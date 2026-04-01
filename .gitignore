@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+gym-frontend/node_modules/
+gym-backend/node_modules/
+
+# Environment variables (KEEP SECRETS SAFE!)
+.env
+gym-backend/.env
+gym-frontend/.env
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db

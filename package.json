@@ -1,0 +1,12 @@
+{
+  "name": "vanguard-fitness-project",
+  "version": "1.0.0",
+  "scripts": {
+    "install-all": "npm install --prefix gym-frontend && npm install --prefix gym-backend",
+    "dev": "concurrently \"npm run dev --prefix gym-backend\" \"npm run dev --prefix gym-frontend\"",
+    "start": "concurrently \"npm start --prefix gym-backend\" \"npm run dev --prefix gym-frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
